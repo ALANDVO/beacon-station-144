@@ -15,6 +15,10 @@ Status: in_progress
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
 
+Implementation: `enhanced generate command to parse and display DESIGN.md sections`
+
+Tests: `verify generate works for all 5 designs`, `verify list command still works`, `verify error handling for unknown design`
+
 ---
 
 Alan Vo · [alanvo.net](https://alanvo.net) · [X: @alanvoasi](https://x.com/alanvoasi)
